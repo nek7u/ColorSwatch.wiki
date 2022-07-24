@@ -16,5 +16,6 @@ Color swatch for Rainmeter skins.
 ***
 **Currently available on..**  
 > [OhTenkiMoe](https://github.com/nek7u/OhTenkiMoe/wiki) Weather skin for people living in JAPAN.  
-> * Skin `OhTenki Icon Daily` right-click > Themes > Background color  
+> 1. Skin `OhTenki Icon Daily` right-click > Themes > Background transparency > `30%`  
+> 2. Skin `OhTenki Icon Daily` right-click > Themes > Background color  
 
