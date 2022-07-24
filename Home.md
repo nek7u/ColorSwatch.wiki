@@ -4,8 +4,14 @@ Color swatch for Rainmeter skins.
 
 ### Preview
 ![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/preview1.png)  
+<p><br></p>
+
 ![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/description1.png)  
+<p><br></p>
+
 ![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/cell10x10.png)  
+<p><br></p>
+
 ![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/contextmenu.png)  
 ***
 **Currently available on..**  
