@@ -15,5 +15,6 @@ Color swatch for Rainmeter skins.
 ![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/contextmenu.png)  
 ***
 **Currently available on..**  
-> [OhTenkiMoe](https://github.com/nek7u/OhTenkiMoe/wiki) Weather skin for people living in JAPAN.
+> [OhTenkiMoe](https://github.com/nek7u/OhTenkiMoe/wiki) Weather skin for people living in JAPAN.  
+> * Skin `OhTenki Icon Daily` right-click > Themes > Background color  
 
