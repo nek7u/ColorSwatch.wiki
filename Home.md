@@ -9,7 +9,7 @@ Color swatch for Rainmeter skins.
 ![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/description1.png)  
 <p><br></p>
 
-![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/cell10x10.png)  
+![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/smallsize.png)  
 <p><br></p>
 
 ![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/contextmenu.png)  
