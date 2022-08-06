@@ -6,9 +6,6 @@ Color swatch for a Rainmeter skin.
 ![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/preview.colorswatch.gif)  
 <p><br></p>
 
-![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/preview1.png)  
-<p><br></p>
-
 ![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/description1.png)  
 <p><br></p>
 
