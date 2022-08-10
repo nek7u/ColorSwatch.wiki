@@ -3,16 +3,14 @@
 Color swatch for a Rainmeter skin.  
 
 ### Preview
+![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/smallsize.png)  
+<p><br></p>
+
 ![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/preview.colorswatch.gif)  
 <p><br></p>
 
 ![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/description1.png)  
 <p><br></p>
-
-![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/smallsize.png)  
-<p><br></p>
-
-![](https://raw.githubusercontent.com/nek7u/ColorSwatch/main/w/images/home/contextmenu.png)  
 
 ### Credits
 * [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [Community](https://forum.rainmeter.net/)  
