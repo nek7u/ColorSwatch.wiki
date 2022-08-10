@@ -20,7 +20,7 @@ Color swatch for a Rainmeter skin.
 * [Material Icons](https://fonts.google.com/icons) by [Google](https://github.com/google/material-design-icons)  
 
 ***
-**Currently available on..**  
+**Currently, available on..**  
 > [📦 Demo.ColorSwatch.rmskin](https://github.com/nek7u/ColorSwatch/releases/latest/download/Demo.ColorSwatch.rmskin)  
 
 > [OhTenkiMoe](https://github.com/nek7u/OhTenkiMoe/wiki) Weather skin for people living in JAPAN.  [📦 **OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)  
