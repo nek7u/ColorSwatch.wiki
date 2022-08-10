@@ -21,6 +21,8 @@ Color swatch for a Rainmeter skin.
 
 ***
 **Currently available on..**  
+> [📦 Demo.ColorSwatch.rmskin](https://github.com/nek7u/ColorSwatch/releases/download/2022-08-09/Demo.ColorSwatch.rmskin)  
+
 > [OhTenkiMoe](https://github.com/nek7u/OhTenkiMoe/wiki) Weather skin for people living in JAPAN.  [📦 **OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)  
 > 1. Skin `OhTenki Icon Daily` right-click > Themes > Background transparency > `30%`  
 > 2. Skin `OhTenki Icon Daily` right-click > Themes > Background color  
